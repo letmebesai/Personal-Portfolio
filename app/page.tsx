@@ -83,27 +83,32 @@ export default function Home() {
       </section>
       <section id="experience" className="wrap">
         <small>Experience</small>
-        <h2>Engineering timeline</h2>
+        <h2>Professional experience</h2>
         <details open>
           <summary>
-            2026 &nbsp; / &nbsp; Federated learning research &middot; SASTRA
+            Jun 2026 – Present &nbsp; / &nbsp; Strategic Data Analyst &middot;
+            Strategic Research Insights (SRI)
           </summary>
           <p>
-            For my final-year project I coordinated training across three
-            laptops using Flower and FedProx. I compared four CNNs to select a
-            backbone for our hybrid classifier.
+            I built and maintain a survey data pipeline for more than 10 case
+            studies. I use Python, pandas and NumPy to clean missing values,
+            investigate outliers and standardize category codes before
+            reporting.
           </p>
-          <Link href="/work/crop/">Read case study &rarr;</Link>
+          <p>
+            I check survey branching logic and data integrity, then write and
+            run WinCross jobs to produce cross-tabulations and dashboards.
+          </p>
         </details>
         <details>
           <summary>
             Jun–Jul 2025 &nbsp; / &nbsp; Digital, Data &amp; AIML Engineering
-            Intern &middot; Enova by Veolia
+            Intern &middot; Enova Facilities Management (Veolia, MAF Group)
           </summary>
           <p>
             I built a work order classifier using TF-IDF and Random Forest,
-            separated training from evaluation, and deployed the prediction
-            workflow in Streamlit with feedback from mentors.
+            reducing manual triage and improving prediction efficiency by 20%. I
+            deployed it in Streamlit for real-time predictions.
           </p>
         </details>
       </section>
@@ -131,13 +136,35 @@ export default function Home() {
             );
           })}
         </div>
-        <h3>Credentials &amp; achievements</h3>
+      </section>
+      <section className="wrap" id="credentials">
+        <small>Learning</small>
+        <h2>Courses and certifications</h2>
+        <div className="grid gap-4 md:grid-cols-3">
+          <article>
+            <small>DeepLearning.AI</small>
+            <h3>Data Engineering Certificate</h3>
+            <p>2026</p>
+          </article>
+          <article>
+            <small>Udemy</small>
+            <h3>Data science and Python</h3>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>Complete Data Science Bootcamp</li>
+              <li>Python 100 Days of Code Bootcamp</li>
+              <li>Machine Learning A-Z</li>
+            </ul>
+          </article>
+          <article>
+            <small>SASTRA University</small>
+            <h3>Industrial Internet of Things (IIoT) Workshop</h3>
+          </article>
+        </div>
+        <h3>Achievements</h3>
         <p>
-          4th place, Daksh STEM Hackathon 2025 (IoT and embedded systems). Udemy
-          coursework includes Complete Data Science Bootcamp 2025, Python
-          Bootcamp and Machine Learning A-Z.
+          200+ LeetCode problems solved &middot; 500+ GitHub commits &middot;
+          4th place at the 2025 Daksh STEM Hackathon (IoT and embedded systems)
         </p>
-        <p>Competitive programming &middot; C++ and STL practice on LeetCode</p>
       </section>
       <section className="wrap" id="research">
         <small>Research &amp; writing</small>
@@ -160,6 +187,13 @@ export default function Home() {
             DOI 10.1109/ICICI68773.2026.11580868 <ArrowUpRight />
           </a>
         </article>
+        <h3>Federated learning research at SASTRA</h3>
+        <p>
+          For my 2026 final-year project, I coordinated training across three
+          laptops using Flower and FedProx and benchmarked four CNNs for our
+          hybrid classifier.
+        </p>
+        <Link href="/work/crop/">Read case study &rarr;</Link>
         <h3>
           <Link href="/notes/">
             <BookOpen /> What a single accuracy score misses &rarr;
@@ -170,6 +204,32 @@ export default function Home() {
         </a>
       </section>
       <Contact />
+      <figure
+        className="bg-cover bg-center text-white"
+        style={{
+          backgroundImage:
+            "linear-gradient(90deg, #090d0ff5, #090d0f88), url(" +
+            base +
+            "/field.webp)",
+        }}
+      >
+        <div className="wrap py-20 md:py-28">
+          <blockquote className="max-w-3xl text-3xl font-bold leading-tight text-balance md:text-5xl">
+            &ldquo;Let success fill your heart without going to your head. Let
+            failure sharpen your mind without weighing on your heart.&rdquo;
+          </blockquote>
+          <figcaption className="mt-8 flex items-center gap-4 text-lg font-bold">
+            <Image
+              src={base + "/sai.webp"}
+              width={72}
+              height={72}
+              className="size-18 rounded-full object-cover ring-2 ring-[#71efcb]"
+              alt=""
+            />
+            {name}
+          </figcaption>
+        </div>
+      </figure>
     </>
   );
 }
