@@ -1,0 +1,18 @@
+import Link from "../../components/link";
+
+<div className="wrap reading">
+
+# What a single accuracy score misses
+
+Our leaf classifier reached 98% overall test accuracy. But each of the three laptops in our experiment saw a different crop. What would a grower running the apple client actually see?
+
+## Count the test images
+
+We tested on 740 apple images, 771 corn images and 1,213 tomato images. That means tomato contributed nearly 45% of the pooled score. A gain there can mask a loss on apple.
+
+## Look at individual classes
+
+After 40 rounds our hybrid model reached roughly 97% on apple and 99% on tomato. Within apple, grey spot recall was 84%. That gap is where I would start a review of missed cases before testing in the field.
+
+<Link href="/work/crop/">Read the case study</Link>
+</div>
